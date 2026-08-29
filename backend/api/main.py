@@ -73,7 +73,7 @@ class SimulationEngine:
         self.telemetry_logger = TelemetryLogger()
 
         self.mode = "FINE_POINTING"
-        self._detumble_stable_count = 0
+        self._detumble_stable_count = 0 
         self._safe_stable_count = 0
 
         self.active_websockets: Set[WebSocket] = set()
